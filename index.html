@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XJTU Exam Packs · 独立题库分发站</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --badge-bg: #eff6ff;
+      --badge-text: #1d4ed8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #3b82f6;
+        --accent-hover: #60a5fa;
+        --badge-bg: #1e3a8a;
+        --badge-text: #bfdbfe;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .url-box {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+    }
+    .url-input {
+      flex: 1;
+      min-width: 240px;
+      border: none;
+      background: transparent;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9rem;
+      outline: none;
+    }
+    .btn {
+      border: none;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #fff;
+      padding: 9px 16px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .hint {
+      margin: 12px 0 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .stat-label {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .stat-value {
+      font-size: 1.6rem;
+      font-weight: 700;
+    }
+    .stat-unit {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .stat-sub {
+      margin-top: 4px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .table-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .table-header {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .table-header h2 {
+      margin: 0;
+      font-size: 1.1rem;
+    }
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--bg);
+    }
+    tr:last-child td { border-bottom: none; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+    .muted { font-size: 0.78rem; color: var(--muted); margin-top: 2px; }
+    .dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 500;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <h1>XJTU Exam Packs · 独立题库分发站</h1>
+      <p class="subtitle">
+        共收录 <strong>24</strong> 门课程包（3624 题 · 173 章 · 199 张知识卡），支持 SHA-256 完整性校验与一键订阅安装。
+      </p>
+      <div class="url-box">
+        <input id="catalog-url" class="url-input" type="text" readonly value="./catalog.json" aria-label="catalog.json URL" />
+        <button id="copy-btn" class="btn" type="button">一键复制 Catalog URL</button>
+      </div>
+      <p class="hint">
+        使用方式：复制上方 <code>catalog.json</code> 完整地址，打开 <strong>XJTU Exam Studio → 选课中心</strong>，粘贴后点击加载即可批量勾选安装课程。
+      </p>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">课程包总数</div>
+        <div class="stat-value">24 <span class="stat-unit">门</span></div>
+        <div class="stat-sub">Schema v1.1 · 2026-12-07</div>
+      </div>
+      
+      <div class="stat-card">
+        <div class="stat-label">公共基础课</div>
+        <div class="stat-value">8 <span class="stat-unit">门</span></div>
+        <div class="stat-sub">2058 题 · 60 章 · 87 知识卡</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-label">工科专业基础课</div>
+        <div class="stat-value">10 <span class="stat-unit">门</span></div>
+        <div class="stat-sub">222 题 · 62 章 · 16 知识卡</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-label">思政与通识课</div>
+        <div class="stat-value">6 <span class="stat-unit">门</span></div>
+        <div class="stat-sub">1344 题 · 51 章 · 96 知识卡</div>
+      </div>
+    </section>
+
+    <section class="table-card">
+      <div class="table-header">
+        <h2>已收录课程包清单</h2>
+        <span class="muted">所有 .examhub 包均托管于 ./packs/</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>课程名称</th>
+              <th>分类</th>
+              <th class="num">题目数</th>
+              <th class="num">章节数</th>
+              <th class="num">体积</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+      <tr>
+        <td>
+          <span class="dot" style="background:#059669"></span>
+          <strong>高等数学 III（上）</strong>
+          <div class="muted">xjtu-calc · v2026.12.2</div>
+        </td>
+        <td><span class="badge">公共基础课</span></td>
+        <td class="num">321</td>
+        <td class="num">7</td>
+        <td class="num">94.4 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#d97706"></span>
+          <strong>大学化学</strong>
+          <div class="muted">xjtu-chem · v2026.12.2</div>
+        </td>
+        <td><span class="badge">公共基础课</span></td>
+        <td class="num">390</td>
+        <td class="num">9</td>
+        <td class="num">117.6 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#0284c7"></span>
+          <strong>复变函数与积分变换</strong>
+          <div class="muted">xjtu-complex · v2026.12.1</div>
+        </td>
+        <td><span class="badge">公共基础课</span></td>
+        <td class="num">146</td>
+        <td class="num">8</td>
+        <td class="num">28.7 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#7c3aed"></span>
+          <strong>大学计算机基础（C语言版）</strong>
+          <div class="muted">xjtu-cs · v2026.12.3</div>
+        </td>
+        <td><span class="badge">公共基础课</span></td>
+        <td class="num">336</td>
+        <td class="num">8</td>
+        <td class="num">95.2 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#2563eb"></span>
+          <strong>线性代数与解析几何</strong>
+          <div class="muted">xjtu-linalg · v2026.12.2</div>
+        </td>
+        <td><span class="badge">公共基础课</span></td>
+        <td class="num">313</td>
+        <td class="num">8</td>
+        <td class="num">97.2 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#0284c7"></span>
+          <strong>高等数学（下）</strong>
+          <div class="muted">xjtu-math2 · v2026.12.2</div>
+        </td>
+        <td><span class="badge">公共基础课</span></td>
+        <td class="num">126</td>
+        <td class="num">5</td>
+        <td class="num">33.6 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#7c3aed"></span>
+          <strong>大学物理</strong>
+          <div class="muted">xjtu-physics · v2026.12.1</div>
+        </td>
+        <td><span class="badge">公共基础课</span></td>
+        <td class="num">183</td>
+        <td class="num">9</td>
+        <td class="num">71.0 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#7c3aed"></span>
+          <strong>概率论与数理统计</strong>
+          <div class="muted">xjtu-prob · v2026.12.3</div>
+        </td>
+        <td><span class="badge">公共基础课</span></td>
+        <td class="num">243</td>
+        <td class="num">6</td>
+        <td class="num">55.8 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#7c3aed"></span>
+          <strong>电路</strong>
+          <div class="muted">xjtu-circuit · v2026.12.1</div>
+        </td>
+        <td><span class="badge">工科专业基础课</span></td>
+        <td class="num">11</td>
+        <td class="num">6</td>
+        <td class="num">4.4 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#0d9488"></span>
+          <strong>离散数学</strong>
+          <div class="muted">xjtu-discrete · v2026.12.2</div>
+        </td>
+        <td><span class="badge">工科专业基础课</span></td>
+        <td class="num">56</td>
+        <td class="num">5</td>
+        <td class="num">16.8 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#0284c7"></span>
+          <strong>电工电子技术</strong>
+          <div class="muted">xjtu-ee · v2026.12.1</div>
+        </td>
+        <td><span class="badge">工科专业基础课</span></td>
+        <td class="num">15</td>
+        <td class="num">6</td>
+        <td class="num">4.9 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#059669"></span>
+          <strong>工程力学</strong>
+          <div class="muted">xjtu-em · v2026.12.1</div>
+        </td>
+        <td><span class="badge">工科专业基础课</span></td>
+        <td class="num">15</td>
+        <td class="num">8</td>
+        <td class="num">5.1 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#0284c7"></span>
+          <strong>流体力学</strong>
+          <div class="muted">xjtu-fluid · v2026.12.1</div>
+        </td>
+        <td><span class="badge">工科专业基础课</span></td>
+        <td class="num">27</td>
+        <td class="num">5</td>
+        <td class="num">8.4 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#0284c7"></span>
+          <strong>Fortran / 工程分析程序设计</strong>
+          <div class="muted">xjtu-fortran · v2026.12.2</div>
+        </td>
+        <td><span class="badge">工科专业基础课</span></td>
+        <td class="num">10</td>
+        <td class="num">5</td>
+        <td class="num">6.1 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#dc2626"></span>
+          <strong>传热学与燃烧学</strong>
+          <div class="muted">xjtu-heat · v2026.12.1</div>
+        </td>
+        <td><span class="badge">工科专业基础课</span></td>
+        <td class="num">19</td>
+        <td class="num">5</td>
+        <td class="num">8.1 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#d97706"></span>
+          <strong>机械设计基础</strong>
+          <div class="muted">xjtu-mechdesign · v2026.12.2</div>
+        </td>
+        <td><span class="badge">工科专业基础课</span></td>
+        <td class="num">27</td>
+        <td class="num">7</td>
+        <td class="num">9.8 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#ea580c"></span>
+          <strong>工程热力学</strong>
+          <div class="muted">xjtu-thermo · v2026.12.1</div>
+        </td>
+        <td><span class="badge">工科专业基础课</span></td>
+        <td class="num">22</td>
+        <td class="num">6</td>
+        <td class="num">9.6 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#0284c7"></span>
+          <strong>理论力学</strong>
+          <div class="muted">xjtu-tm · v2026.12.1</div>
+        </td>
+        <td><span class="badge">工科专业基础课</span></td>
+        <td class="num">20</td>
+        <td class="num">9</td>
+        <td class="num">6.7 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#dc2626"></span>
+          <strong>思想道德与法治</strong>
+          <div class="muted">xjtu-ethics · v2026.12.1</div>
+        </td>
+        <td><span class="badge">思政与通识课</span></td>
+        <td class="num">80</td>
+        <td class="num">7</td>
+        <td class="num">29.6 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#b91c1c"></span>
+          <strong>中国近现代史纲要</strong>
+          <div class="muted">xjtu-history · v2026.12.1</div>
+        </td>
+        <td><span class="badge">思政与通识课</span></td>
+        <td class="num">31</td>
+        <td class="num">11</td>
+        <td class="num">16.6 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#dc2626"></span>
+          <strong>毛泽东思想和中国特色社会主义理论体系概论</strong>
+          <div class="muted">xjtu-maogai · v2026.12.2</div>
+        </td>
+        <td><span class="badge">思政与通识课</span></td>
+        <td class="num">116</td>
+        <td class="num">12</td>
+        <td class="num">22.9 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#dc2626"></span>
+          <strong>马克思主义基本原理</strong>
+          <div class="muted">xjtu-marx · v2026.12.1</div>
+        </td>
+        <td><span class="badge">思政与通识课</span></td>
+        <td class="num">140</td>
+        <td class="num">8</td>
+        <td class="num">23.2 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#15803d"></span>
+          <strong>军事理论与国防教育</strong>
+          <div class="muted">xjtu-military · v2026.12.2</div>
+        </td>
+        <td><span class="badge">思政与通识课</span></td>
+        <td class="num">613</td>
+        <td class="num">5</td>
+        <td class="num">48.2 KB</td>
+      </tr>
+
+      <tr>
+        <td>
+          <span class="dot" style="background:#b91c1c"></span>
+          <strong>习近平新时代中国特色社会主义思想概论</strong>
+          <div class="muted">xjtu-xithought · v2026.12.2</div>
+        </td>
+        <td><span class="badge">思政与通识课</span></td>
+        <td class="num">364</td>
+        <td class="num">8</td>
+        <td class="num">47.1 KB</td>
+      </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+  <script>
+    (function () {
+      const input = document.getElementById('catalog-url');
+      const btn = document.getElementById('copy-btn');
+      const resolvedUrl = new URL('catalog.json', window.location.href).href;
+      input.value = resolvedUrl;
+      btn.addEventListener('click', async function () {
+        try {
+          await navigator.clipboard.writeText(resolvedUrl);
+          btn.textContent = '已复制 ✓';
+          setTimeout(() => { btn.textContent = '一键复制 Catalog URL'; }, 1800);
+        } catch {
+          input.select();
+          document.execCommand('copy');
+          btn.textContent = '已复制 ✓';
+          setTimeout(() => { btn.textContent = '一键复制 Catalog URL'; }, 1800);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

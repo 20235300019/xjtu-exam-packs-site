@@ -1,0 +1,975 @@
+{
+  "schema_version": "1.1",
+  "generated_at": "2026-12-07T15:22:04.310Z",
+  "total_packs": 24,
+  "categories": [
+    {
+      "name": "公共基础课",
+      "pack_count": 8,
+      "total_questions": 2058,
+      "total_chapters": 60,
+      "total_knowledge_cards": 87
+    },
+    {
+      "name": "工科专业基础课",
+      "pack_count": 10,
+      "total_questions": 222,
+      "total_chapters": 62,
+      "total_knowledge_cards": 16
+    },
+    {
+      "name": "思政与通识课",
+      "pack_count": 6,
+      "total_questions": 1344,
+      "total_chapters": 51,
+      "total_knowledge_cards": 96
+    }
+  ],
+  "packs": [
+    {
+      "pack_id": "xjtu-calc",
+      "version": "2026.12.2",
+      "filename": "xjtu-calc-v2026.12.2.examhub",
+      "category": "公共基础课",
+      "origin": "pipeline",
+      "size_bytes": 96658,
+      "sha256": "5991a54b0fa45cab5d67fc7084ec480789b376ef52b219661de0176ee52c60f2",
+      "exported_at": "2026-12-07T12:13:44.777Z",
+      "author": "Migrated from final-exam-hub",
+      "description": "高等数学 III（上）（从旧版 study_hub.db 无损迁移）",
+      "course": {
+        "id": "calc",
+        "code": "",
+        "name": "高等数学 III（上）",
+        "short_name": "高数III",
+        "color": "#059669",
+        "default_mode": "pdf_handwrite",
+        "weekly_days": 4,
+        "weekday_minutes": 40,
+        "weekend_minutes": 90,
+        "exam_window": "第16周结课，第17~18周分布考试",
+        "schedule_note": "高数III课表联动版：彻底避开周二满课，锁定周一晚 / 周三下午 / 周四上午空档 / 周五刷手感 + 周末1.5h查漏补缺；W17~W18整卷模考",
+        "aliases": [
+          "高数",
+          "高等数学",
+          "微积分",
+          "极限",
+          "连续",
+          "导数",
+          "微分",
+          "积分",
+          "定积分",
+          "calc",
+          "CA"
+        ]
+      },
+      "stats": {
+        "chapters": 7,
+        "questions": 321,
+        "knowledge_cards": 14,
+        "plans": 0,
+        "daily_guides": 0
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-chem",
+      "version": "2026.12.2",
+      "filename": "xjtu-chem-v2026.12.2.examhub",
+      "category": "公共基础课",
+      "origin": "pipeline",
+      "size_bytes": 120372,
+      "sha256": "71da6c8a7e344d540318b78ead8e6d4e06924161f4856e3daa32d3254a3ee559",
+      "exported_at": "2026-12-07T12:49:31.704Z",
+      "author": "Migrated from final-exam-hub",
+      "description": "大学化学（从旧版 study_hub.db 无损迁移）",
+      "course": {
+        "id": "chem",
+        "code": "",
+        "name": "大学化学",
+        "short_name": "大化",
+        "color": "#d97706",
+        "default_mode": "hybrid",
+        "weekly_days": 2,
+        "weekday_minutes": 35,
+        "weekend_minutes": 60,
+        "exam_window": "第16周结课，第17~18周分布考试",
+        "schedule_note": "单双周自适应：周一晚（当日大化课，在线刷概念不累手）+ 单周周四实验前 / 双周周三晚（避开双周周四满课）+ 周末1h查漏补缺",
+        "aliases": [
+          "大化",
+          "大学化学",
+          "化学",
+          "热力学",
+          "平衡",
+          "电化学",
+          "沉淀",
+          "配位",
+          "杂化",
+          "chem",
+          "CH"
+        ]
+      },
+      "stats": {
+        "chapters": 9,
+        "questions": 390,
+        "knowledge_cards": 11,
+        "plans": 20,
+        "daily_guides": 0
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-complex",
+      "version": "2026.12.1",
+      "filename": "xjtu-complex-v2026.12.1.examhub",
+      "category": "公共基础课",
+      "origin": "pipeline",
+      "size_bytes": 29386,
+      "sha256": "0eea3301dec1723aabb5b9a7f58ea4485097bd8914d82d8debdab9abdbec3bcd",
+      "exported_at": "2026-12-07T12:30:13.416Z",
+      "author": "XJTU Exam Studio Pipeline",
+      "description": "西安交通大学《复变函数与积分变换》2019–2022 历年期末与重修真题及解析课程包（覆盖 8 套完整真题卷），涵盖复数与解析函数、复积分、Taylor/Laurent 级数、留数与实积分、保形映射、Fourier 变换与 Laplace 变换。",
+      "course": {
+        "id": "complex",
+        "code": "MATH2015",
+        "name": "复变函数与积分变换",
+        "short_name": "复变",
+        "color": "#0284c7",
+        "default_mode": "hybrid",
+        "weekly_days": 3,
+        "weekday_minutes": 45,
+        "weekend_minutes": 75,
+        "exam_window": "第16-18周（期末）",
+        "schedule_note": "柯西积分、Laurent 展开、留数定理（含无穷远点与实积分）及 Laplace 变换解微分/积分方程为西交大复变期末必考大题。",
+        "aliases": [
+          "复变",
+          "复变函数",
+          "积分变换",
+          "复积",
+          "complex"
+        ]
+      },
+      "stats": {
+        "chapters": 8,
+        "questions": 146,
+        "knowledge_cards": 10,
+        "plans": 4,
+        "daily_guides": 2
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-cs",
+      "version": "2026.12.3",
+      "filename": "xjtu-cs-v2026.12.3.examhub",
+      "category": "公共基础课",
+      "origin": "pipeline",
+      "size_bytes": 97452,
+      "sha256": "f284e73cb13fecc0c21c7fee94ef812630397517e019ffa50593453cf349659e",
+      "exported_at": "2026-12-07T12:59:30.270Z",
+      "author": "Migrated from final-exam-hub",
+      "description": "大学计算机基础（C语言版）（从旧版 study_hub.db 无损迁移）",
+      "course": {
+        "id": "cs",
+        "code": "",
+        "name": "大学计算机基础（C语言版）",
+        "short_name": "大机基",
+        "color": "#7c3aed",
+        "default_mode": "online_quiz",
+        "weekly_days": 2,
+        "weekday_minutes": 30,
+        "weekend_minutes": 45,
+        "exam_window": "第16周结课，第17~18周上机/期末考试",
+        "schedule_note": "防超前+单双周自适应：W11~W13先刷已学硬件/网络/编码/C基础与数组，W14起跟进函数指针结构体与算法；周二晚满课躺刷30m + 单周周三晚/双周周五下午",
+        "aliases": [
+          "大机基",
+          "计算机",
+          "c语言",
+          "数组",
+          "指针",
+          "循环",
+          "结构体",
+          "进制",
+          "cs",
+          "CS"
+        ]
+      },
+      "stats": {
+        "chapters": 8,
+        "questions": 336,
+        "knowledge_cards": 10,
+        "plans": 0,
+        "daily_guides": 0
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-linalg",
+      "version": "2026.12.2",
+      "filename": "xjtu-linalg-v2026.12.2.examhub",
+      "category": "公共基础课",
+      "origin": "pipeline",
+      "size_bytes": 99571,
+      "sha256": "ec03e6a12e7ea8c57be0ef626eb7de915edb0ebc2a0419623d69c497a9d6574b",
+      "exported_at": "2026-12-07T12:49:08.512Z",
+      "author": "Migrated from final-exam-hub",
+      "description": "线性代数与解析几何（从旧版 study_hub.db 无损迁移）",
+      "course": {
+        "id": "linalg",
+        "code": "",
+        "name": "线性代数与解析几何",
+        "short_name": "线代",
+        "color": "#2563eb",
+        "default_mode": "pdf_handwrite",
+        "weekly_days": 3,
+        "weekday_minutes": 40,
+        "weekend_minutes": 90,
+        "exam_window": "第16周结课，第17~18周分布考试",
+        "schedule_note": "按课表动态排班：避开周二早8晚9满课，固定周三下午 / 周四上午空档 / 周五刷手感 + 周末1.5h查漏补缺；第8章与模考放W17~W18",
+        "aliases": [
+          "线代",
+          "线性代数",
+          "行列式",
+          "矩阵",
+          "向量",
+          "特征值",
+          "二次型",
+          "linalg",
+          "LA"
+        ]
+      },
+      "stats": {
+        "chapters": 8,
+        "questions": 313,
+        "knowledge_cards": 13,
+        "plans": 28,
+        "daily_guides": 0
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-math2",
+      "version": "2026.12.2",
+      "filename": "xjtu-math2-v2026.12.2.examhub",
+      "category": "公共基础课",
+      "origin": "pipeline",
+      "size_bytes": 34427,
+      "sha256": "10b0547f0e3c4fb3a02e4a2da3e30d81230cdb28dd3f04b2c575a6a2821349d1",
+      "exported_at": "2026-12-07T12:11:58.569Z",
+      "author": "XJTU Exam Studio Pipeline",
+      "description": "西安交通大学《高等数学（下）》历年真题与期中期末模拟精选课程包（2022-2025），涵盖多元微分、重积分、曲线曲面积分与无穷级数。",
+      "course": {
+        "id": "math2",
+        "code": "MATH1002",
+        "name": "高等数学（下）",
+        "short_name": "高数下",
+        "color": "#0284c7",
+        "default_mode": "hybrid",
+        "weekly_days": 4,
+        "weekday_minutes": 45,
+        "weekend_minutes": 75,
+        "exam_window": "第9周（期中）/ 第18周（期末）",
+        "schedule_note": "先攻克多元微分与重积分（期中核心），再系统刷曲线曲面积分（三大公式）与无穷级数（期末核心）。",
+        "aliases": [
+          "高数下",
+          "高等数学下",
+          "高等数学（下）",
+          "多元微积分",
+          "重积分",
+          "曲线曲面积分",
+          "无穷级数",
+          "math2"
+        ]
+      },
+      "stats": {
+        "chapters": 5,
+        "questions": 126,
+        "knowledge_cards": 10,
+        "plans": 9,
+        "daily_guides": 0
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-physics",
+      "version": "2026.12.1",
+      "filename": "xjtu-physics-v2026.12.1.examhub",
+      "category": "公共基础课",
+      "origin": "pipeline",
+      "size_bytes": 72661,
+      "sha256": "e20ad603b987a68b113d450e2cea0590bb58172e44a3931080395bc770370ea5",
+      "exported_at": "2026-12-07T12:38:50.982Z",
+      "author": "XJTU Exam Studio Pipeline",
+      "description": "西安交通大学《大学物理（上、下）》历年期中与期末真题及解析课程包（覆盖 2022–2026 版上下册真题卷），涵盖质点运动学、守恒定律与刚体定轴转动、狭义相对论、静电场、恒定磁场与电磁感应、机械振动与机械波、波动光学、气体动理论与热力学基础及量子物理。",
+      "course": {
+        "id": "physics",
+        "code": "PHYS1001",
+        "name": "大学物理",
+        "short_name": "大物",
+        "color": "#7c3aed",
+        "default_mode": "hybrid",
+        "weekly_days": 4,
+        "weekday_minutes": 45,
+        "weekend_minutes": 90,
+        "exam_window": "第9周（期中）/ 第17-18周（期末）",
+        "schedule_note": "上册重在牛顿力学、三大守恒定律、刚体定轴转动与电磁场高斯/环路定理；下册重在简谐振动与机械波、波动光学干涉衍射偏振、热力学循环与熵变及量子物理基础。",
+        "aliases": [
+          "大物",
+          "大学物理",
+          "物理",
+          "大物上",
+          "大物下",
+          "力学",
+          "电磁学",
+          "波动光学",
+          "热学",
+          "量子物理",
+          "physics"
+        ]
+      },
+      "stats": {
+        "chapters": 9,
+        "questions": 183,
+        "knowledge_cards": 9,
+        "plans": 6,
+        "daily_guides": 4
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-prob",
+      "version": "2026.12.3",
+      "filename": "xjtu-prob-v2026.12.3.examhub",
+      "category": "公共基础课",
+      "origin": "pipeline",
+      "size_bytes": 57104,
+      "sha256": "50938f41e0e24ff142c3187a1c0d3bc0e370474f2d7de3a1bd94c3515ff5d653",
+      "exported_at": "2026-12-07T12:57:57.757Z",
+      "author": "XJTU Exam Studio Pipeline",
+      "description": "西安交通大学《概率论与数理统计》历年真题与期中期末精选课程包（2021-2026），涵盖概率公理、一维/多维随机变量、数字特征、极限定理、抽样分布、参数估计与假设检验。",
+      "course": {
+        "id": "prob",
+        "code": "MATH2001",
+        "name": "概率论与数理统计",
+        "short_name": "概率论",
+        "color": "#7c3aed",
+        "default_mode": "hybrid",
+        "weekly_days": 4,
+        "weekday_minutes": 40,
+        "weekend_minutes": 70,
+        "exam_window": "第10周（期中）/ 第18周（期末）",
+        "schedule_note": "第1-3章为期中核心（多维随机变量卷积与条件密度为必考大题）；第4-6章为期末核心（大数定律、三大抽样分布、极大似然估计与假设检验）。",
+        "aliases": [
+          "概率论",
+          "概率统计",
+          "概率论与数理统计",
+          "数理统计",
+          "prob"
+        ]
+      },
+      "stats": {
+        "chapters": 6,
+        "questions": 243,
+        "knowledge_cards": 10,
+        "plans": 8,
+        "daily_guides": 0
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-circuit",
+      "version": "2026.12.1",
+      "filename": "xjtu-circuit-v2026.12.1.examhub",
+      "category": "工科专业基础课",
+      "origin": "pipeline",
+      "size_bytes": 4491,
+      "sha256": "93ab755c0e7146ac1fda720bd9f97153a6009819c7d07849156c910e572a90f3",
+      "exported_at": "2026-12-07T15:06:06.249Z",
+      "author": "XJTU Exam Studio",
+      "description": "西安交通大学「电路」真题与核心考点题库（2013–2025 真题与解析精选，严格剔除无图不可还原题，保留纯文字自洽与拓扑可还原题）。",
+      "course": {
+        "id": "circuit",
+        "code": "ELEC2002",
+        "name": "电路",
+        "short_name": "电路",
+        "color": "#7c3aed",
+        "default_mode": "hybrid",
+        "weekly_days": 4,
+        "weekday_minutes": 45,
+        "weekend_minutes": 60,
+        "exam_window": "期末周",
+        "schedule_note": "重点攻克节点电压法、戴维南与最大功率传输、三要素法、正弦稳态相量分析及三相/二端口网络。",
+        "aliases": [
+          "电路理论",
+          "电路分析",
+          "电路基础"
+        ]
+      },
+      "stats": {
+        "chapters": 6,
+        "questions": 11,
+        "knowledge_cards": 3,
+        "plans": 0,
+        "daily_guides": 0
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-discrete",
+      "version": "2026.12.2",
+      "filename": "xjtu-discrete-v2026.12.2.examhub",
+      "category": "工科专业基础课",
+      "origin": "pipeline",
+      "size_bytes": 17230,
+      "sha256": "5247472794f00492d5dc7114c086eebaa38d1ee02e2c271345c3212d63303330",
+      "exported_at": "2026-12-07T12:54:14.385Z",
+      "author": "XJTU Exam Studio Pipeline",
+      "description": "西安交通大学《离散数学》历年期末真题与核心速查课程包，涵盖集合与基数、二元关系与偏序、代数系统与格、图论连通性、Euler/Hamilton图及最短路算法。",
+      "course": {
+        "id": "discrete",
+        "code": "COMP2012",
+        "name": "离散数学",
+        "short_name": "离散",
+        "color": "#0d9488",
+        "default_mode": "hybrid",
+        "weekly_days": 3,
+        "weekday_minutes": 40,
+        "weekend_minutes": 60,
+        "exam_window": "第16-18周（期末）",
+        "schedule_note": "集合等势证明、等价关系与 Hasse 图、群与陪集划分、连通支与 Euler/Hamilton 判定为西交大离散数学必考大题。",
+        "aliases": [
+          "离散数学",
+          "离散",
+          "discrete"
+        ]
+      },
+      "stats": {
+        "chapters": 5,
+        "questions": 56,
+        "knowledge_cards": 5,
+        "plans": 1,
+        "daily_guides": 0
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-ee",
+      "version": "2026.12.1",
+      "filename": "xjtu-ee-v2026.12.1.examhub",
+      "category": "工科专业基础课",
+      "origin": "pipeline",
+      "size_bytes": 5046,
+      "sha256": "ca9f789c282de16ef259e30ecb0656086f87f13166c2aae474ef49cd1ecf0cb4",
+      "exported_at": "2026-12-07T15:06:06.041Z",
+      "author": "XJTU Exam Studio",
+      "description": "西安交通大学「电工电子技术」真题与核心考点题库（2024–2026 期中/期末真题精选，纯文字自洽题与可文字还原拓扑题）。",
+      "course": {
+        "id": "ee",
+        "code": "ELEC2001",
+        "name": "电工电子技术",
+        "short_name": "电工电子",
+        "color": "#0284c7",
+        "default_mode": "hybrid",
+        "weekly_days": 4,
+        "weekday_minutes": 45,
+        "weekend_minutes": 60,
+        "exam_window": "期末周",
+        "schedule_note": "电工部分重在相量法与戴维南等效；电子部分重在运放虚短虚断、三极管静态工作点与数字逻辑化简。",
+        "aliases": [
+          "电工电子技术I",
+          "电工与电子技术",
+          "电工1",
+          "模电数电"
+        ]
+      },
+      "stats": {
+        "chapters": 6,
+        "questions": 15,
+        "knowledge_cards": 3,
+        "plans": 0,
+        "daily_guides": 0
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-em",
+      "version": "2026.12.1",
+      "filename": "xjtu-em-v2026.12.1.examhub",
+      "category": "工科专业基础课",
+      "origin": "pipeline",
+      "size_bytes": 5257,
+      "sha256": "497328f6a626d21f2e0d27e0d5d9ffb6ffd603dd07a17e7a8a285d2ef3b2e62a",
+      "exported_at": "2026-12-07T15:06:48.405Z",
+      "author": "Community",
+      "description": "",
+      "course": {
+        "id": "em",
+        "code": "MECH2002",
+        "name": "工程力学",
+        "short_name": "工力",
+        "color": "#059669",
+        "default_mode": "hybrid",
+        "weekly_days": 4,
+        "weekday_minutes": 45,
+        "weekend_minutes": 90,
+        "exam_window": "期末周",
+        "schedule_note": "聚焦静力学平衡、轴向拉压、剪切挤压、圆轴扭转、平面弯曲与压杆稳定。",
+        "aliases": [
+          "工程力学",
+          "EM",
+          "Engineering Mechanics"
+        ]
+      },
+      "stats": {
+        "chapters": 8,
+        "questions": 15,
+        "knowledge_cards": 0,
+        "plans": 0,
+        "daily_guides": 0
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-fluid",
+      "version": "2026.12.1",
+      "filename": "xjtu-fluid-v2026.12.1.examhub",
+      "category": "工科专业基础课",
+      "origin": "pipeline",
+      "size_bytes": 8617,
+      "sha256": "c1c4c499cdbbd0990380ec0292607183b6ccaf13d11cb784adf226df2d7a2616",
+      "exported_at": "2026-12-07T15:07:32.019Z",
+      "author": "XJTU Exam Studio Community",
+      "description": "西安交通大学《流体力学I》期末真题课程包（2025-2026学年期末回忆版完整收录，含填空、选择、判断与动量/管路/可压缩流动计算题）。",
+      "course": {
+        "id": "fluid",
+        "code": "MECH2005",
+        "name": "流体力学",
+        "short_name": "流体",
+        "color": "#0284c7",
+        "default_mode": "hybrid",
+        "weekly_days": 3,
+        "weekday_minutes": 45,
+        "weekend_minutes": 60,
+        "exam_window": "期末周",
+        "schedule_note": "重点掌握雷诺输运定理、伯努利方程与动量方程联合求解、边界层与管路水头损失、一维定常可压缩等熵流动与正激波。",
+        "aliases": [
+          "流体",
+          "流体力学",
+          "流体力学I"
+        ]
+      },
+      "stats": {
+        "chapters": 5,
+        "questions": 27,
+        "knowledge_cards": 0,
+        "plans": 0,
+        "daily_guides": 0
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-fortran",
+      "version": "2026.12.2",
+      "filename": "xjtu-fortran-v2026.12.2.examhub",
+      "category": "工科专业基础课",
+      "origin": "pipeline",
+      "size_bytes": 6293,
+      "sha256": "5d375207edc51cd394f9de6a0ccd528ff5957ed1b00abb6cb4bc9fbc50559a5e",
+      "exported_at": "2026-12-07T15:21:53.522Z",
+      "author": "XJTU Exam Studio",
+      "description": "西安交通大学《Fortran / 工程分析程序设计》期末复习与真题精选课程包（涵盖表达式与类型、分支循环、数组与字符串、过程与模块、派生类型与指针、文件 I/O 及程序改错）。",
+      "course": {
+        "id": "fortran",
+        "code": "COMP2003",
+        "name": "Fortran / 工程分析程序设计",
+        "short_name": "Fortran",
+        "color": "#0284c7",
+        "default_mode": "online_quiz",
+        "weekly_days": 3,
+        "weekday_minutes": 40,
+        "weekend_minutes": 60,
+        "exam_window": "期末周",
+        "schedule_note": "重点掌握数组内存布局（列优先）、隐式 DO 循环、FORMAT 格式控制与 FUNCTION/SUBROUTINE 参数传递",
+        "aliases": [
+          "Fortran",
+          "工程分析程序设计",
+          "Fortran程序设计",
+          "Fortran程序设计基础"
+        ]
+      },
+      "stats": {
+        "chapters": 5,
+        "questions": 10,
+        "knowledge_cards": 2,
+        "plans": 0,
+        "daily_guides": 0
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-heat",
+      "version": "2026.12.1",
+      "filename": "xjtu-heat-v2026.12.1.examhub",
+      "category": "工科专业基础课",
+      "origin": "pipeline",
+      "size_bytes": 8263,
+      "sha256": "35ec297f5ad137515651413716108b11bc4d1b5d1a2ae7cf8b6f5ed09c6fd663",
+      "exported_at": "2026-12-07T15:08:45.627Z",
+      "author": "XJTU Exam Studio Community",
+      "description": "西安交通大学《传热学与燃烧学》期末真题课程包（涵盖传热学导热/对流/辐射/换热器与燃烧学化学动力学/着火/火焰传播/异相燃烧经典真题）。",
+      "course": {
+        "id": "heat",
+        "code": "ENER2003",
+        "name": "传热学与燃烧学",
+        "short_name": "传热燃烧",
+        "color": "#dc2626",
+        "default_mode": "hybrid",
+        "weekly_days": 4,
+        "weekday_minutes": 45,
+        "weekend_minutes": 60,
+        "exam_window": "期末周",
+        "schedule_note": "传热学重点掌握集中参数法、管内湍流对流与换热器对数平均温差计算、辐射热阻网络；燃烧学重点掌握着火热自燃条件、层流火焰传播速度与碳粒/液滴燃烧规律。",
+        "aliases": [
+          "传热",
+          "传热学",
+          "燃烧",
+          "燃烧学"
+        ]
+      },
+      "stats": {
+        "chapters": 5,
+        "questions": 19,
+        "knowledge_cards": 0,
+        "plans": 0,
+        "daily_guides": 0
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-mechdesign",
+      "version": "2026.12.2",
+      "filename": "xjtu-mechdesign-v2026.12.2.examhub",
+      "category": "工科专业基础课",
+      "origin": "pipeline",
+      "size_bytes": 10024,
+      "sha256": "72293274acabb39adc12e80593b4968d5246aafcef5375e18135baba65aa2329",
+      "exported_at": "2026-12-07T15:21:53.537Z",
+      "author": "XJTU Exam Studio",
+      "description": "西安交通大学《机械设计基础》期末复习与真题精选课程包（含机构自由度、连杆/凸轮、带/齿轮/蜗杆/轮系、螺纹/轴/滚动轴承校核计算）。",
+      "course": {
+        "id": "mechdesign",
+        "code": "MECH2001",
+        "name": "机械设计基础",
+        "short_name": "机设",
+        "color": "#d97706",
+        "default_mode": "hybrid",
+        "weekly_days": 4,
+        "weekday_minutes": 45,
+        "weekend_minutes": 90,
+        "exam_window": "期末周",
+        "schedule_note": "概念选择/填空与四大校核计算（螺纹、齿轮、轴承、疲劳）并重",
+        "aliases": [
+          "机设",
+          "机械设计",
+          "机械设计基础",
+          "802机械设计基础"
+        ]
+      },
+      "stats": {
+        "chapters": 7,
+        "questions": 27,
+        "knowledge_cards": 3,
+        "plans": 0,
+        "daily_guides": 0
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-thermo",
+      "version": "2026.12.1",
+      "filename": "xjtu-thermo-v2026.12.1.examhub",
+      "category": "工科专业基础课",
+      "origin": "pipeline",
+      "size_bytes": 9816,
+      "sha256": "1747be3bf9b3d721f43590e4d0bb4145db2d630e32b4fc7fbd963ecdc28fbe23",
+      "exported_at": "2026-12-07T15:06:23.250Z",
+      "author": "XJTU Exam Studio Community",
+      "description": "西安交通大学《工程热力学》期末真题精选课程包（覆盖2018-2026学年期末真题，含填空、判断、简答与循环/喷管/㶲分析计算题）。",
+      "course": {
+        "id": "thermo",
+        "code": "ENER2001",
+        "name": "工程热力学",
+        "short_name": "工热",
+        "color": "#ea580c",
+        "default_mode": "hybrid",
+        "weekly_days": 4,
+        "weekday_minutes": 45,
+        "weekend_minutes": 60,
+        "exam_window": "期末周",
+        "schedule_note": "重点突破热力学第二定律熵产与㶲损失、喷管定熵/不可逆流动、湿空气及蒸汽动力/制冷循环计算。",
+        "aliases": [
+          "工热",
+          "工程热力学",
+          "热力学"
+        ]
+      },
+      "stats": {
+        "chapters": 6,
+        "questions": 22,
+        "knowledge_cards": 0,
+        "plans": 0,
+        "daily_guides": 0
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-tm",
+      "version": "2026.12.1",
+      "filename": "xjtu-tm-v2026.12.1.examhub",
+      "category": "工科专业基础课",
+      "origin": "pipeline",
+      "size_bytes": 6874,
+      "sha256": "06a933b7966d2deb3748d22509ffb467b51665e81ce309d6c609639b9308ce68",
+      "exported_at": "2026-12-07T15:06:48.193Z",
+      "author": "Community",
+      "description": "",
+      "course": {
+        "id": "tm",
+        "code": "MECH2001",
+        "name": "理论力学",
+        "short_name": "理力",
+        "color": "#0284c7",
+        "default_mode": "hybrid",
+        "weekly_days": 4,
+        "weekday_minutes": 45,
+        "weekend_minutes": 90,
+        "exam_window": "期末周",
+        "schedule_note": "静力学→运动学→动力学三阶段递进刷题，重点突破合成运动与动力学三大定理。",
+        "aliases": [
+          "理论力学",
+          "TM",
+          "Theoretical Mechanics"
+        ]
+      },
+      "stats": {
+        "chapters": 9,
+        "questions": 20,
+        "knowledge_cards": 0,
+        "plans": 0,
+        "daily_guides": 0
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-ethics",
+      "version": "2026.12.1",
+      "filename": "xjtu-ethics-v2026.12.1.examhub",
+      "category": "思政与通识课",
+      "origin": "pipeline",
+      "size_bytes": 30320,
+      "sha256": "134557eb33fa92b9247d82e7052448af22d530b401e0c8380531cc848bf301f5",
+      "exported_at": "2026-12-07T15:11:38.114Z",
+      "author": "XJTU Exam Studio Community",
+      "description": "西安交通大学「思想道德与法治」（2023年版统编教材）期末复习课程包，含AB卷完整真题60道+高频判断/简答20道、7章背诵知识卡及2周冲刺计划。",
+      "course": {
+        "id": "ethics",
+        "code": "MARX1001",
+        "name": "思想道德与法治",
+        "short_name": "思修",
+        "color": "#dc2626",
+        "default_mode": "online_quiz",
+        "weekly_days": 3,
+        "weekday_minutes": 45,
+        "weekend_minutes": 60,
+        "exam_window": "期末周",
+        "schedule_note": "客观题刷题+主观题采分点背诵结合",
+        "aliases": [
+          "思修",
+          "德法",
+          "思想道德与法治"
+        ]
+      },
+      "stats": {
+        "chapters": 7,
+        "questions": 80,
+        "knowledge_cards": 14,
+        "plans": 6,
+        "daily_guides": 6
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-history",
+      "version": "2026.12.1",
+      "filename": "xjtu-history-v2026.12.1.examhub",
+      "category": "思政与通识课",
+      "origin": "pipeline",
+      "size_bytes": 17030,
+      "sha256": "d4712c8f17120b418e4cc3b9d93eaa4b6a8160e187379fa620c87bbf69131329",
+      "exported_at": "2026-12-07T15:10:22.622Z",
+      "author": "XJTU Exam Studio",
+      "description": "西安交通大学《中国近现代史纲要》（2023版统编教材）期末复习课程包。涵盖导言至第十章核心史实、易混辨析、单选/多选/判断/材料分析与简答大题，附带背诵向知识卡与冲刺学习计划。",
+      "course": {
+        "id": "history",
+        "code": "MARX1002",
+        "name": "中国近现代史纲要",
+        "short_name": "史纲",
+        "color": "#b91c1c",
+        "default_mode": "online_quiz",
+        "weekly_days": 4,
+        "weekday_minutes": 40,
+        "weekend_minutes": 60,
+        "exam_window": "期末考试周",
+        "schedule_note": "重点考察导言与第1至第7章，兼顾第8至第10章核心表述；客观题重在史实记忆与易混辨析，主观题重在采分点话术。",
+        "aliases": [
+          "史纲",
+          "近现代史",
+          "中国近现代史纲要"
+        ]
+      },
+      "stats": {
+        "chapters": 11,
+        "questions": 31,
+        "knowledge_cards": 8,
+        "plans": 6,
+        "daily_guides": 6
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-maogai",
+      "version": "2026.12.2",
+      "filename": "xjtu-maogai-v2026.12.2.examhub",
+      "category": "思政与通识课",
+      "origin": "pipeline",
+      "size_bytes": 23472,
+      "sha256": "057439ac4a28c0774bde75ce7e96cb02222a2bc026696d97b1ce0c633eedaf12",
+      "exported_at": "2026-12-07T15:21:53.546Z",
+      "author": "XJTU Exam Studio",
+      "description": "西安交通大学「毛泽东思想和中国特色社会主义理论体系概论」（2023版教材口径）精选题库与背诵知识卡",
+      "course": {
+        "id": "maogai",
+        "code": "MARX1002",
+        "name": "毛泽东思想和中国特色社会主义理论体系概论",
+        "short_name": "毛概",
+        "color": "#dc2626",
+        "default_mode": "online_quiz",
+        "exam_window": "期末周",
+        "aliases": [
+          "毛概"
+        ]
+      },
+      "stats": {
+        "chapters": 12,
+        "questions": 116,
+        "knowledge_cards": 27,
+        "plans": 2,
+        "daily_guides": 0
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-marx",
+      "version": "2026.12.1",
+      "filename": "xjtu-marx-v2026.12.1.examhub",
+      "category": "思政与通识课",
+      "origin": "pipeline",
+      "size_bytes": 23718,
+      "sha256": "bec10532dc2394f901bc7932fa964ab46a1b88876fb4ded562ecfe1b8696cc6e",
+      "exported_at": "2026-12-07T15:12:05.049Z",
+      "author": "XJTU Exam Studio",
+      "description": "西安交通大学「马克思主义基本原理」2023版统编教材口径课程包，含2023-2025年期末真题与24道核心判断题、全书8章背诵知识卡与3周冲刺计划。",
+      "course": {
+        "id": "marx",
+        "code": "MARX1001",
+        "name": "马克思主义基本原理",
+        "short_name": "马原",
+        "color": "#dc2626",
+        "default_mode": "online_quiz",
+        "weekly_days": 3,
+        "weekday_minutes": 45,
+        "weekend_minutes": 90,
+        "exam_window": "期末周",
+        "schedule_note": "2023版统编教材口径，重点突破1-4章马哲与政经，兼顾导论及5-7章。",
+        "aliases": [
+          "马原",
+          "马克思主义基本原理"
+        ]
+      },
+      "stats": {
+        "chapters": 8,
+        "questions": 140,
+        "knowledge_cards": 8,
+        "plans": 6,
+        "daily_guides": 6
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-military",
+      "version": "2026.12.2",
+      "filename": "xjtu-military-v2026.12.2.examhub",
+      "category": "思政与通识课",
+      "origin": "pipeline",
+      "size_bytes": 49338,
+      "sha256": "04de0a187da11d27fc9d79daacdc7ca7d92137aeca9b31dd463c7fca76752f3c",
+      "exported_at": "2026-12-07T15:21:53.562Z",
+      "author": "XJTU Exam Studio",
+      "description": "西安交通大学「军事理论与国防教育」（钱学组第三版提纲与最新复习题库口径）精选题库与背诵知识卡",
+      "course": {
+        "id": "military",
+        "code": "MIL1001",
+        "name": "军事理论与国防教育",
+        "short_name": "军事理论",
+        "color": "#15803d",
+        "default_mode": "online_quiz",
+        "exam_window": "期末周",
+        "aliases": [
+          "军理",
+          "国防教育"
+        ]
+      },
+      "stats": {
+        "chapters": 5,
+        "questions": 613,
+        "knowledge_cards": 15,
+        "plans": 2,
+        "daily_guides": 0
+      },
+      "schema_valid": true
+    },
+    {
+      "pack_id": "xjtu-xithought",
+      "version": "2026.12.2",
+      "filename": "xjtu-xithought-v2026.12.2.examhub",
+      "category": "思政与通识课",
+      "origin": "pipeline",
+      "size_bytes": 48211,
+      "sha256": "4580f5324bef7673264d6d0c8fdc4d0f4aa276ed48ac3de686df9c98e10da520",
+      "exported_at": "2026-12-07T15:21:53.595Z",
+      "author": "XJTU Exam Studio",
+      "description": "西安交通大学「习近平新时代中国特色社会主义思想概论」（钱学组第七版提纲与2024-2025真题口径）精选题库与背诵知识卡",
+      "course": {
+        "id": "xithought",
+        "code": "MARX1005",
+        "name": "习近平新时代中国特色社会主义思想概论",
+        "short_name": "习思想",
+        "color": "#b91c1c",
+        "default_mode": "online_quiz",
+        "exam_window": "期末周",
+        "aliases": [
+          "习思想",
+          "习概"
+        ]
+      },
+      "stats": {
+        "chapters": 8,
+        "questions": 364,
+        "knowledge_cards": 24,
+        "plans": 2,
+        "daily_guides": 0
+      },
+      "schema_valid": true
+    }
+  ]
+}
